@@ -1,0 +1,270 @@
+.college-list-container {
+  margin-top: 40px;
+  position: relative;
+  z-index: 2;
+}
+
+.college-list-container h2 {
+  margin-bottom: 40px;
+  color: #ffffff;
+  font-size: 2.2rem;
+  font-weight: 600;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.college-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 28px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.college-card {
+  background: rgba(30, 30, 45, 0.95);
+  padding: 28px;
+  border-radius: 18px;
+  border: 1px solid rgba(102, 126, 234, 0.2);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.college-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 70px rgba(102, 126, 234, 0.2);
+  border-color: rgba(102, 126, 234, 0.4);
+}
+
+.college-details {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.college-details h3 {
+  margin: 0 0 15px 0;
+  color: #667eea;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.college-details p {
+  margin: 10px 0;
+  font-size: 0.95rem;
+  color: #b0b0b0;
+  line-height: 1.6;
+}
+
+.college-details p strong {
+  color: #e0e0e0;
+  font-weight: 600;
+}
+
+.card-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  border-top: 1px solid #333333;
+  padding-top: 20px;
+}
+
+.edit-btn,
+.delete-btn {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.edit-btn {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  box-shadow: 0 10px 25px rgba(16, 185, 129, 0.3);
+}
+
+.edit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 40px rgba(16, 185, 129, 0.5);
+}
+
+.edit-btn:active {
+  transform: translateY(0);
+}
+
+.delete-btn {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: white;
+  box-shadow: 0 10px 25px rgba(239, 68, 68, 0.3);
+}
+
+.delete-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 40px rgba(239, 68, 68, 0.5);
+}
+
+.delete-btn:active {
+  transform: translateY(0);
+}
+
+.no-data {
+  color: #b0b0b0;
+  font-style: italic;
+  padding: 60px 20px;
+  font-size: 1.2rem;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.table-container {
+  margin-top: 60px;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+  overflow-x: auto;
+}
+
+.table-container h2 {
+  margin-bottom: 30px;
+  color: #ffffff;
+  font-size: 2rem;
+  font-weight: 600;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.college-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(30, 30, 45, 0.95);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(102, 126, 234, 0.2);
+  backdrop-filter: blur(10px);
+  animation: fadeInUp 0.8s ease-out;
+  min-width: 1000px;
+}
+
+.college-table thead {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.3) 0%, rgba(118, 75, 162, 0.2) 100%);
+  border-bottom: 2px solid rgba(102, 126, 234, 0.4);
+}
+
+.college-table thead th {
+  padding: 18px 16px;
+  text-align: left;
+  color: #667eea;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.college-table tbody tr {
+  border-bottom: 1px solid rgba(102, 126, 234, 0.1);
+  transition: all 0.3s ease;
+}
+
+.college-table tbody tr:hover {
+  background: rgba(102, 126, 234, 0.1);
+  transform: scale(1.01);
+}
+
+.college-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.college-table tbody td {
+  padding: 16px;
+  color: #b0b0b0;
+  font-size: 0.95rem;
+  white-space: normal;
+  word-wrap: break-word;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+.college-table tbody td strong {
+  color: #e0e0e0;
+  font-weight: 600;
+}
+
+.table-actions {
+  display: flex;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.table-edit-btn,
+.table-delete-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+  font-size: 0.85rem;
+}
+
+.table-edit-btn {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+}
+
+.table-edit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(16, 185, 129, 0.5);
+}
+
+.table-delete-btn {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: white;
+  box-shadow: 0 8px 20px rgba(239, 68, 68, 0.3);
+}
+
+.table-delete-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(239, 68, 68, 0.5);
+}
+
+@media (max-width: 1024px) {
+  .college-table {
+    min-width: 800px;
+  }
+
+  .college-table tbody td {
+    padding: 12px;
+    font-size: 0.85rem;
+  }
+
+  .table-edit-btn,
+  .table-delete-btn {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+
+  .table-container {
+    padding: 0 10px;
+  }
+} 
